@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-Saya **Karuniawan Bangun Triatmojo**, lulusan S1 Matematika (S.Mat.) dari Institut Teknologi Sepuluh Nopember (ITS) yang berfokus pada data analytics, business intelligence, dan pemodelan kuantitatif.
+I'm **Karuniawan Bangun Triatmojo**, a Mathematics graduate (S.Mat.) from Institut Teknologi Sepuluh Nopember (ITS) focused on data analytics, business intelligence, and quantitative modeling.
 
-- 🔭 **Saat ini sedang mengerjakan:** Analisis data, dashboard pelaporan, serta pemodelan risiko & keuangan kuantitatif.
-- 🌱 **Saat ini sedang memperdalam:** Pemodelan statistik, time series forecasting, dan alur kerja Business Intelligence.
-- 🛠️ **Tools yang digunakan:** Microsoft Excel, Google Sheets, Power BI, SQL, Python, dan R.
-- 📫 **Cara menghubungi:** [LinkedIn](https://www.linkedin.com/in/atmojo/) atau `bangunatmojo1@gmail.com`
+- 🔭 **Currently working on:** Data analysis, reporting dashboards, and quantitative risk/financial modeling.
+- 🌱 **Currently learning:** Deeper applications of statistical modeling, forecasting, and BI workflows.
+- 🛠️ **Tools I use:** Microsoft Excel, Google Sheets, Power BI, SQL, Python, and R.
+- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/atmojo/) or `bangunatmojo1@gmail.com`
